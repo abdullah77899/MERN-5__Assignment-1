@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Assignment 1</title>
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+</head>
+
+
+<body>
+<br><br>
+
+  <h2>Challenge 1 : Basic Page Setup</h2> 
+
+   <h1><i>Welcome to My Website</i></h1>
+<p>I am ASM Abdullah. I live in chittagong. I do bussiness in here. This website is about myself. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque sed non perspiciatis molestias ipsa quasi atque sapiente saepe minima laboriosam culpa corporis maxime aspernatur doloremque sint, animi mollitia ducimus. Dolor. Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi tenetur vel ullam quisquam porro nihil, magni, doloremque mollitia deleniti provident aut iste illum totam nostrum, quos ipsum eaque beatae! Necessitatibus, officiis sapiente deserunt provident inventore perferendis nemo, minus culpa dolore dolor delectus incidunt. Optio deleniti molestiae sit sed debitis nulla!</p>
+<hr>
+<br><br>
+<h2>Challenge 2 : Lists</h2> <br>
+<h3>An ordered list with my top 5 favorite foods :</h3>
+<ol>
+    <li>Rice</li>
+    <li>Dal</li>
+    <li>Fish</li>
+    <li>Tea</li>
+    <li>Coffee</li>
+</ol>
+<br>
+<h3>An unordered list with 3 of my hobbies :</h3>
+<ul>
+    <li>Watching Movies</li>
+    <li>Playing Table Tenis</li>
+    <li>Traveling</li>
+</ul>
+<br>
+<h3>An Nested List (List inside a list) :</h3>
+
+<ol>
+    <li>Tea
+        <li>Coffee
+            <li>Milk
+                <ul>
+                <li>Cow milk
+
+                     <dl>
+                        <dd>
+                        <dt>-Most common</dt>
+                          </dd>
+                    </dl>
+                </li>
+                <li>Goat milk
+                    <dl>
+                        <dd>
+                        <dt>-Not common</dt>
+                        </dd>
+                     </dl>
+                 </li>             
+            </ul>
+            </li>
+        </li>
+    </li>
+</ol>
+
+
+<br><br>
+<h2>Challenge 3 : Links</h2>
+
+<h3> 3 types of Links :</h3>
+<br>
+<ol>
+    <li><a href="https://www.google.com">Google.com</a>
+        <li><a href="https://www.youtube.com/" target="_blank">YouTube.com</a>
+            <li><a href="#C10">Jump to challenge 10</a></li>
+        </li>
+    </li>
+</ol>
+
+
+<br><br>
+
+
+<h2>Challenge 4 : Images (Clickable)</h2>
+<a href="https://www.lonelyplanet.com/destinations/france" target="_blank">
+
+    <figure>
+
+<img src="./assets/kevin-bessat-s68juqYE6PE-unsplash.jpg" alt="Eiffel Tower" width="400" height="500">
+<figcaption>Figure : Eiffel Tower, Paris</figcaption>
+
+</figure>
+
+</a>
+
+<br><br>
+
+<h2>Challenge 5 : Tables</h2>
+<br>
+
+<h3><i>My Marksheet</i></h3>
+
+<table><tr>
+    <th>Subject</th>
+    <th>Marks</th>
+    <th>Grade</th>
+</tr>
+<tr>
+    <td>Bangla</td>
+    <td>60</td>
+    <td>C</td>
+</tr>
+<tr>
+    <td>English</td>
+    <td>70</td>
+    <td>B</td>
+</tr>
+<tr>
+    <td>Math</td>
+    <td>80</td>
+    <td>A</td>
+</tr>
+</table>
+<br><br><br><br>
+
+<h2>Challenge 6 : Multimedia</h2>
+
+<br>
+<figure>
+<audio controls>
+    <!-- <source src="./assets/sample-3s.mp3" type="audio/ogg"> -->
+    <source src="./assets/sample-3s.mp3" type="audio/mpeg">
+    Your Browser does not support the audio element.
+</audio>
+<figcaption>Audio sample: Background music</figcaption>
+
+</figure>
+
+<br>
+<br>
+
+<figure>
+<video width="320" height="240" controls>
+
+<source src="./assets/6568706-uhd_4096_2160_25fps.mp4" type="video/mp4">
+Your Browser does not support the audio element.
+</video>
+
+<figcaption>Video sample: Ideal working environment</figcaption>
+</figure>
+<br>
+<br>
+
+
+<h2>Challenge 7 : Semantic Structure</h2>
+<br>
+
+
+
+<header>
+    <!-- multiple headers can be possible -->
+    <h3>My Semantic HTML Page</h3>
+    <p>Using proper structure with header, nav, main, and footer</p>
+</header>
+
+<nav>
+    <!-- Only for major navigation links -->
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+<br>
+<main>
+<!-- <mark>Only one main tag in a document.</mark> it must not be inside of article, nav, header or footer. it should not contain sidebars, navigation links, logos, search forms -->
+ 
+    <!-- <section>A document splits into multiple sections with a heading (i.e h1)</section>
+    <article>An article is an independent content of the website which make sense on its own as a self-contained complete total topic such as posts, comments, product cards, newspaper articles</article> -->
+    <article>
+        <h3>The Importance of Semantic HTML</h3>
+        <p>
+            Semantic HTML improves accessibility
+            and code readability. <br>
+            By using tags like <code>&lt;header&gt;</code>,
+            <code>&lt;nav&gt;</code>, 
+            <code>&lt;main&gt;</code> and
+            <code>&lt;footer&gt;</code>, developers create a logical structure that
+            helps wdebsites in SEO.
+        </p>
+    </article>
+    
+    
+    
+    
+</main>
+
+<!-- <aside>
+        
+   it can be used to represent sidebar in a webpage.     
+        
+</aside> -->
+<br>
+<footer>
+      <!-- multiple footers can be possible -->
+
+    <p>&copy; 2025 My Semantic Webpage | All Rights Reserved</p>
+  </footer>
+
+<br><br><br>
+<h2>Challenge 8 : Forms with Validation</h2>
+
+<h4>
+
+      <form action="/server_page.php">
+    
+    <label for="uname">Username : </label>
+    <input type="text" id="uname" name="user_name" value="ASM Abdullah" size="30" required><br><br>
+    <label for="uname">Password  : </label>
+    <input type="text" id="uname" name="user_name" value="password123" size="31" required><br><br>
+    <input type="checkbox" id="remember" name="forRemember" value="Remember">
+    <label for="remember">Remember Me</label><br>
+  <pre>  <input type="submit" value="  Login  "> </pre>
+
+
+        </form>
+    
+</h4>
+
+<br><br>
+
+
+<h2>Challenge 9 : Blog Article </h2>
+
+<br>
+<main>
+<article>
+    
+
+<div>
+    <h3>Blog Name :</h3>
+  </div>
+  
+
+
+      <div >
+        <header>
+            <h3>Exploring Small Wins</h3>
+            <p>Published: <time datetime="2025-10-15">October 15, 2025</time> | Author: Jane Doe</p>
+
+        
+    </header>
+        <div>
+            <figure>
+<img src="./assets/small wins.PNG" alt="Small boy celebrating small things !" width="800" height="500">
+<figcaption>Fig : Small wins are not small</figcaption>
+
+        </figure></div>
+        
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam voluptatem quibusdam odit nisi ea nemo. Delectus odio explicabo praesentium ipsum est, quibusdam temporibus autem necessitatibus dolorum maxime expedita veritatis officiis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, in totam! Mollitia sit vitae consequatur harum, ipsum explicabo, accusamus temporibus excepturi doloremque reprehenderit velit obcaecati quibusdam quidem ad amet recusandae animi nam eveniet quo! Esse minima nam nulla pariatur recusandae? Nesciunt soluta voluptatum iste minus illo omnis, rerum, incidunt iusto consequuntur veniam perferendis saepe dolor animi dolore, corrupti exercitationem maiores magnam eaque. Aut odit officiis temporibus commodi dolores distinctio libero nobis ducimus nihil iure ullam praesentium porro, nesciunt, necessitatibus tempora, fuga rem magnam recusandae laudantium. Eum, eius impedit, inventore earum quisquam, blanditiis reprehenderit ex exercitationem expedita nisi temporibus in saepe.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat similique possimus corporis quos, alias vitae enim eveniet ipsa culpa esse illum iste natus debitis dolor sed facere soluta ipsam dicta nam quidem atque fugiat temporibus numquam at. Deleniti, beatae quas, temporibus excepturi, eos harum iusto dolores assumenda nobis amet dolor!</p>
+      </div>
+  
+
+</article>
+</main>
+
+  <footer >
+    <p>© 2025 Jane Doe</p>
+  </footer>
+
+
+
+<br><br><br>
+
+<h2>Challenge 10 : Product Listing Page </h2>
+<br>
+<header>
+    <h2>Our Products</h2>
+    <p><strong><i>Browse our featured items as follows:</i></strong></p>
+  </header>
+  <br>
+
+  <main>
+    <!-- Product list -->
+    <section aria-label="Product list">
+
+      <!-- Product 1 -->
+      <article>
+        <h3>Category: Electronics</h3> 
+        <pre><p>     Price: $79.99</p></pre>
+       <div>
+         <a href="anotherPage.html" title="View Product 1">
+        <figure>
+          <img src="./assets/head phone.PNG" alt="(Clickable) Product 1 image" width="300" height="200">
+          <figcaption>Fig 1 :  Wireless Headphones</figcaption>
+        </figure></a>
+       
+       
+        
+       
+    </div>
+      </article>
+      <br>
+
+      <!-- Product 2 -->
+      <article>
+        <h3>Category: Home</h3>
+        <pre><p>      Price: $12.50</p></pre>
+        <a href="anotherPage.html" title="View Product 2">
+            <div>
+        <figure>
+          <img src="./assets/mug.PNG" alt="(Clickable) Product 2 image" width="300" height="200">
+          <figcaption>Fig 2 :  Ceramic Coffee Mug</figcaption>
+        </figure></a>
+       
+
+
+    </div>
+       
+      </article>
+<br>
+      <!-- Product 3 -->
+      <article>
+        <h3>Category: Outdoors</h3>
+        <pre><p>      Price: $24.00</p></pre>
+        <div>
+        <a href="anotherPage.html" title="View Product 3">
+        <figure>
+          <img src="./assets/light.PNG" alt="(Clickable) Product 3 image" width="300" height="200">
+          <figcaption>Fig 3 :  Compact Camping Lantern</figcaption>
+        </figure>
+    </a>
+    
+</div>
+        
+      </article>
+<br>
+      <!-- Product 4 -->
+      <article>
+        <h3>Category: Apparel</h3>
+        <pre><p>       Price: $19.99</p></pre>
+        <div>
+        <a href="anotherPage.html" title="View Product 4">
+        <figure>
+          <img src="./assets/shirt.PNG" alt="(Clickable) Product 4 image" width="300" height="200">
+          <figcaption>Fig 4 :  Organic Cotton T-Shirt</figcaption>
+        </figure></a>
+      
+        
+    </div>
+      </article>
+      <br>
+
+      <!-- Product 5 -->
+      <article>
+        <h3>Category: Accessories</h3>
+       <pre><p>      Price: $9.50</p></pre>
+<div>
+        <a href="anotherPage.html" title="View Product 5">
+        <figure>
+          <img src="./assets/keychain.PNG" alt="(Clickable) Product 5 image" width="300" height="200">
+          <figcaption>Fig 5 :  Leather Keychain</figcaption>
+        </figure>
+    </a>
+</div>
+        
+      </article>
+
+    </section>
+  </main>
+<br><br>
+  <footer>
+    <p>© 2025  MyFavouriteStore</p>
+  </footer>
+
+  <br><br><br><br>
+
+</body>
+</html>
+
+</body>
+</html>
